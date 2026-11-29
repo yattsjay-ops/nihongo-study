@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nihongo Study</title>
+
+    <!-- GOOGLE FONT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Kosugi+Maru&display=swap"
+          rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app-layout">
+
+        <!-- =================================
+             SIDEBAR
+        ================================== -->
+
+        <aside class="sidebar">
+
+          <div class="sidebar-logo">
+    JIKAN
+</div>
+
+<button id="sidebarToggle" class="sidebar-toggle" title="Tutup Sidebar">
+    <span class="toggle-icon">‹</span>
+</button>
+
+            <p class="sidebar-label">
+                MENU BELAJAR
+            </p>
+
+            <nav class="sidebar-menu">
+
+                <button class="sidebar-item" data-folder="Pagi">
+                    <img class="sidebar-icon" alt="Pagi">
+                    <span>Pagi</span>
+                </button>
+
+                <button class="sidebar-item" data-folder="Siang">
+                    <img class="sidebar-icon" alt="Kegiatan Siang">
+                    <span>Siang</span>
+                </button>
+
+                <button class="sidebar-item" data-folder="Malam">
+                    <img class="sidebar-icon" alt="Malam">
+                    <span>Malam</span>
+                </button>
+
+                <button class="sidebar-item" data-folder="Jikan">
+                    <img class="sidebar-icon" alt="Jikan">
+                    <span>Jikan</span>
+                </button>
+
+                <button class="sidebar-item" data-folder="Bunpou Jikan">
+                    <img class="sidebar-icon" alt="Bunpou Jikan">
+                    <span>Bunpou Jikan</span>
+                </button>
+
+                <button class="sidebar-item" data-folder="Quiz">
+                    <img class="sidebar-icon" alt="Quiz">
+                    <span>Quiz</span>
+                </button>
+
+            </nav>
+
+        </aside>
+
+
+        <!-- =================================
+             KONTEN UTAMA
+        ================================== -->
+
+        <main class="main-content">
+
+            <!-- SEARCH BAR -->
+
+            <div class="search-container">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="🔍 Cari Kosakata..."
+                >
+
+            </div>
+
+
+       <!-- HEADER HALAMAN UTAMA -->
+<header class="main-header">
+
+    <div class="header-content">
+
+        <p class="logo">
+            JIKAN
+        </p>
+
+        <h1>
+            Belajar Bahasa Jepang
+        </h1>
+
+        <p class="subtitle">
+            時間と活動 — Waktu dan kegiatannya
+        </p>
+
+    </div>
+
+</header>
+
+            <!-- 
+                CONTAINER INI TETAP DIPERTAHANKAN
+                UNTUK KOMPATIBILITAS JAVASCRIPT.
+                KARTU FOLDER TIDAK DITAMPILKAN.
+            -->
+
+           </header>
+
+<!-- =================================
+     REKOMENDASI ANIME SLICE OF LIFE
+================================== -->
+
+<section class="anime-recommendation">
+
+    <div class="anime-heading">
+        <span class="anime-eyebrow">JIKAN RECOMMENDS</span>
+        <h2>TOP 5 Anime untuk Belajar Bahasa Jepang</h2>
+        <p>
+            Belajar bahasa Jepang melalui cerita, percakapan,
+            dan kehidupan sehari-hari dalam anime.
+        </p>
+    </div>
+
+    <div class="anime-list">
+
+        <!-- 01 OREGairu -->
+        <article class="anime-item">
+            <div class="anime-number">01</div>
+
+            <div class="anime-poster">
+                <img src="oregairu.jpg" alt="Oregairu">
+            </div>
+
+            <div class="anime-info">
+                <span class="anime-tag">SLICE OF LIFE · SCHOOL</span>
+                <h3>Yahari Ore no Seishun Love Comedy wa Machigatteiru</h3>
+                <p class="anime-japanese">やはり俺の青春ラブコメはまちがっている。</p>
+
+                <p class="anime-description">
+                    Mengikuti kehidupan Hachiman Hikigaya dan interaksinya
+                    dengan orang-orang di lingkungan sekolah. Anime ini
+                    cocok untuk mengamati percakapan antarteman, ungkapan
+                    sarkastik, respons sosial, serta bahasa informal
+                    yang sering digunakan remaja Jepang.
+                </p>
+
+                <div class="anime-learning">
+                    <span>Fokus belajar</span>
+                    <p>Bahasa kasual · Interaksi sosial · Ungkapan opini</p>
+                </div>
+            </div>
+        </article>
+
+
+        <!-- 02 YURU CAMP -->
+        <article class="anime-item">
+            <div class="anime-number">02</div>
+
+            <div class="anime-poster">
+                <img src="yuru-camp.jpg" alt="Yuru Camp">
+            </div>
+
+            <div class="anime-info">
+                <span class="anime-tag">SLICE OF LIFE · CAMPING</span>
+                <h3>Yuru Camp</h3>
+                <p class="anime-japanese">ゆるキャン△</p>
+
+                <p class="anime-description">
+                    Menggambarkan kegiatan berkemah dan perjalanan
+                    para karakter dengan suasana santai. Penonton dapat
+                    mengenali kosakata yang berkaitan dengan alam,
+                    perlengkapan, makanan, perjalanan, dan percakapan
+                    sehari-hari.
+                </p>
+
+                <div class="anime-learning">
+                    <span>Fokus belajar</span>
+                    <p>Kosakata alam · Perjalanan · Aktivitas</p>
+                </div>
+            </div>
+        </article>
+
+
+        <!-- 03 NON NON BIYORI -->
+        <article class="anime-item">
+            <div class="anime-number">03</div>
+
+            <div class="anime-poster">
+                <img src="non-non-biyori.jpg" alt="Non Non Biyori">
+            </div>
+
+            <div class="anime-info">
+                <span class="anime-tag">SLICE OF LIFE · SCHOOL</span>
+                <h3>Non Non Biyori</h3>
+                <p class="anime-japanese">のんのんびより</p>
+
+                <p class="anime-description">
+                    Menghadirkan kehidupan siswa di pedesaan Jepang
+                    dengan aktivitas yang sederhana. Anime ini dapat
+                    membantu pembelajar mengenali kosakata sekolah,
+                    lingkungan pedesaan, kegiatan sehari-hari,
+                    dan percakapan sederhana.
+                </p>
+
+                <div class="anime-learning">
+                    <span>Fokus belajar</span>
+                    <p>Kehidupan sekolah · Lingkungan · Percakapan sederhana</p>
+                </div>
+            </div>
+        </article>
+
+
+        <!-- 04 NISEKOI -->
+        <article class="anime-item">
+            <div class="anime-number">04</div>
+
+            <div class="anime-poster">
+                <img src="nisekoi.jpg" alt="Nisekoi">
+            </div>
+
+            <div class="anime-info">
+                <span class="anime-tag">SLICE OF LIFE · ROMANCE</span>
+                <h3>Nisekoi</h3>
+                <p class="anime-japanese">ニセコイ</p>
+
+                <p class="anime-description">
+                    Mengikuti kehidupan siswa dengan berbagai interaksi
+                    pertemanan, konflik, dan hubungan antarkarakter.
+                    Cocok untuk mengamati percakapan informal,
+                    ekspresi emosional, dan cara menyampaikan
+                    perasaan dalam bahasa Jepang.
+                </p>
+
+                <div class="anime-learning">
+                    <span>Fokus belajar</span>
+                    <p>Bahasa kasual · Emosi · Percakapan antarteman</p>
+                </div>
+            </div>
+        </article>
+
+
+        <!-- 05 GOTOUBUN -->
+        <article class="anime-item">
+            <div class="anime-number">05</div>
+
+            <div class="anime-poster">
+                <img src="gotoubun.jpg" alt="Gotoubun no Hanayome">
+            </div>
+
+            <div class="anime-info">
+                <span class="anime-tag">SLICE OF LIFE · SCHOOL</span>
+                <h3>Gotoubun no Hanayome</h3>
+                <p class="anime-japanese">五等分の花嫁</p>
+
+                <p class="anime-description">
+                    Mengisahkan seorang tutor yang mengajar lima saudara
+                    perempuan dengan kepribadian berbeda. Anime ini
+                    dapat membantu mengamati percakapan sehari-hari,
+                    bahasa dalam kegiatan belajar, ungkapan perasaan,
+                    serta interaksi dalam kehidupan sekolah.
+                </p>
+
+                <div class="anime-learning">
+                    <span>Fokus belajar</span>
+                    <p>Bahasa sekolah · Percakapan · Ungkapan perasaan</p>
+                </div>
+            </div>
+        </article>
+
+    </div>
+
+</section>
+
+<!-- BOARD FOLDER UTAMA -->
+<div id="categoryList"></div>
+
+
+            <!-- =================================
+                 BAGIAN MATERI
+            ================================== -->
+
+            <div id="vocabularySection" style="display: none;">
+
+                <button id="backButton">
+                    ← Kembali ke Beranda
+                </button>
+
+                <h2>
+                    Vocabulary
+                </h2>
+
+                <div id="vocabularyList"></div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+    <!-- JAVASCRIPT UTAMA -->
+
+    <script src="script.js"></script>
+
+
+    <!-- =================================
+         SIDEBAR JAVASCRIPT
+    ================================== -->
+
+    <script>
+        const sidebarToggle = document.getElementById("sidebarToggle");
+const appLayout = document.querySelector(".app-layout");
+const toggleIcon = sidebarToggle.querySelector(".toggle-icon");
+
+sidebarToggle.addEventListener("click", () => {
+    appLayout.classList.toggle("sidebar-collapsed");
+
+    const isCollapsed = appLayout.classList.contains("sidebar-collapsed");
+
+    toggleIcon.textContent = isCollapsed ? "›" : "‹";
+    sidebarToggle.title = isCollapsed ? "Buka Sidebar" : "Tutup Sidebar";
+});
+
+        // Mengambil gambar dari kategori
+        // agar ikon sidebar sama dengan gambar folder.
+
+        document.querySelectorAll(".sidebar-item").forEach(button => {
+
+            const namaFolder = button.dataset.folder;
+
+            const kategori = categories.find(
+                item => item.nama === namaFolder
+            );
+
+            const gambar = button.querySelector(".sidebar-icon");
+
+            if (kategori && kategori.gambar) {
+                gambar.src = kategori.gambar;
+            }
+
+            // Membuka materi langsung dari sidebar.
+
+            button.addEventListener("click", () => {
+
+                const index = categories.findIndex(
+                    item => item.nama === namaFolder
+                );
+
+                if (index !== -1) {
+                    openCategory(index);
+                }
+
+            });
+
+        });
+
+    </script>
+
+</body>
+</html>
